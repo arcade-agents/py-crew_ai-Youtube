@@ -27,6 +27,7 @@ def main():
         goal=globals.AGENT_GOAL,
         backstory=globals.AGENT_BACKSTORY,
         tools=arcade_tools,
+        llm=globals.MODEL,
     )
 
     history = []
